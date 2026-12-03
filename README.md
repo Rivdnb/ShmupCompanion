@@ -7,7 +7,7 @@
   - Personal use: storing strategies for difficult shmups
 
 
-## What I'm learning while building this project:
+## What I'm learning while building this project
 - Implementing a basic REST API (HTTP requests/Controllers/Routing/Services)
 - Storing and managing data via a SQLITE database & EF Core CRUD operations
 - Seperating front-end & back-end, while learning how they should communicate with each other (API requests, DTO's)
@@ -24,7 +24,7 @@
 - Git fundamentals
 - Debugging via traces, breakpoints and logging
 
-## What I want to implement and learn next:
+## What I want to implement and learn next
 - Writing unit tests instead of manually testing
 - A proper UI, moving away from the template CSS
 - Eventually hosting the web-app, so it's accessible on the web
